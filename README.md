@@ -33,7 +33,8 @@ Publish the website in the given URL.
 Figma
 
 ## CODE:
-```code for ss 1:
+```
+code for ss 1:
 <div style="width: 360px; height: 640px; padding: 10px; transform: rotate(180deg); transform-origin:
 0 0; background-image: url(https://via.placeholder.com/360x640); flex-direction: column; justifycontent: flex-start; align-items: flex-start; gap: 10px; display: inline-flex"></div>
 
