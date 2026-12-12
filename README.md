@@ -36,6 +36,7 @@ Figma
 ```code for ss 1:
 <div style="width: 360px; height: 640px; padding: 10px; transform: rotate(180deg); transform-origin:
 0 0; background-image: url(https://via.placeholder.com/360x640); flex-direction: column; justifycontent: flex-start; align-items: flex-start; gap: 10px; display: inline-flex"></div>
+
 code for ss 2:
 <div style="width: 360px; height: 640px; position: relative; background-image:
 url(https://via.placeholder.com/360x640)">
@@ -48,6 +49,7 @@ url(https://via.placeholder.com/360x640)">
 SINGING<br/> <br/>DANCING <br/><br/>FASHION WALK <br/><br/>HERO & HEROINE
 DAY<br/><br/>RETRO DAY <br/><br/>SPORTS EVENTS<br/><br/>TRACK EVENTS</div>
 </div>
+
 code for ss 3:
 <div style="width: 360px; height: 640px; position: relative; background-image:
 url(https://via.placeholder.com/360x640)">
