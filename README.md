@@ -99,7 +99,6 @@ style="color: black; font-size: 20px; font-family: Inter; font-weight: 600; word
 </div>
 ```
 ## OUTPUT:
-![alt text](<../Screenshot 2026-12-12 114319.png>)
-
+![Output](../output.png)
 ## RESULT:
 The program to design, develop and deploy a web application for event registration is completed successfully.
